@@ -1,0 +1,142 @@
+[
+ {
+  "encoder": "acoustic",
+  "train_set": "abc",
+  "layer": null,
+  "C": 0.01,
+  "file": "acoustic_abc.joblib"
+ },
+ {
+  "encoder": "acoustic",
+  "train_set": "abcd",
+  "layer": null,
+  "C": 0.1,
+  "file": "acoustic_abcd.joblib"
+ },
+ {
+  "encoder": "acoustic",
+  "train_set": "d",
+  "layer": null,
+  "C": 1.0,
+  "file": "acoustic_d.joblib"
+ },
+ {
+  "encoder": "acoustic",
+  "train_set": "hindi",
+  "layer": null,
+  "C": 0.01,
+  "file": "acoustic_hindi.joblib"
+ },
+ {
+  "encoder": "acoustic",
+  "train_set": "kannada",
+  "layer": null,
+  "C": 0.01,
+  "file": "acoustic_kannada.joblib"
+ },
+ {
+  "encoder": "acoustic",
+  "train_set": "telugu",
+  "layer": null,
+  "C": 0.01,
+  "file": "acoustic_telugu.joblib"
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "abc",
+  "layer": 13,
+  "C": 0.01,
+  "file": "xlsr300m_abc.joblib"
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "abcd",
+  "layer": 13,
+  "C": 0.01,
+  "file": "xlsr300m_abcd.joblib",
+  "val_auroc_by_layer": {
+   "0": 0.835,
+   "1": 0.868,
+   "2": 0.888,
+   "3": 0.911,
+   "4": 0.915,
+   "5": 0.932,
+   "6": 0.938,
+   "7": 0.948,
+   "8": 0.953,
+   "9": 0.954,
+   "10": 0.957,
+   "11": 0.961,
+   "12": 0.969,
+   "13": 0.971,
+   "14": 0.968,
+   "15": 0.968,
+   "16": 0.962,
+   "17": 0.961,
+   "18": 0.959,
+   "19": 0.952,
+   "20": 0.954,
+   "21": 0.95,
+   "22": 0.946,
+   "23": 0.938,
+   "24": 0.938
+  },
+  "val_auroc": 0.971
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "d",
+  "layer": 14,
+  "C": 0.1,
+  "file": "xlsr300m_d.joblib",
+  "val_auroc_by_layer": {
+   "0": 0.863,
+   "1": 0.918,
+   "2": 0.942,
+   "3": 0.963,
+   "4": 0.955,
+   "5": 0.96,
+   "6": 0.961,
+   "7": 0.968,
+   "8": 0.977,
+   "9": 0.979,
+   "10": 0.977,
+   "11": 0.98,
+   "12": 0.984,
+   "13": 0.987,
+   "14": 0.99,
+   "15": 0.989,
+   "16": 0.988,
+   "17": 0.985,
+   "18": 0.987,
+   "19": 0.983,
+   "20": 0.98,
+   "21": 0.975,
+   "22": 0.969,
+   "23": 0.957,
+   "24": 0.954
+  },
+  "val_auroc": 0.99
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "hindi",
+  "layer": 13,
+  "C": 0.01,
+  "file": "xlsr300m_hindi.joblib"
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "kannada",
+  "layer": 13,
+  "C": 0.01,
+  "file": "xlsr300m_kannada.joblib"
+ },
+ {
+  "encoder": "xlsr300m",
+  "train_set": "telugu",
+  "layer": 13,
+  "C": 0.01,
+  "file": "xlsr300m_telugu.joblib"
+ }
+]

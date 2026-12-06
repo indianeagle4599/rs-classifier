@@ -1,0 +1,909 @@
+{
+ "hardware": {
+  "cpu": "Intel Core i7-14700HX",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "acoustic": {
+  "abc": {
+   "kannada": {
+    "acc": [
+     0.563,
+     0.608,
+     0.589,
+     0.633,
+     0.671,
+     0.684,
+     0.722
+    ],
+    "auroc": [
+     0.594,
+     0.616,
+     0.65,
+     0.684,
+     0.737,
+     0.772,
+     0.788
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.96
+    ],
+    "acc_at_5s": 0.671,
+    "acc_at_8s": 0.684,
+    "acc_at_clip_end": 0.722,
+    "mean_time_to_confident_s": 3.0,
+    "median_time_to_confident_s": 3.0,
+    "std_time_to_confident_s": 1.54,
+    "confident_call_coverage": 0.057,
+    "decided_pct": 0.057,
+    "mean_clip_duration_s": 7.96
+   },
+   "telugu": {
+    "acc": [
+     0.58,
+     0.561,
+     0.624,
+     0.643,
+     0.662,
+     0.656,
+     0.669
+    ],
+    "auroc": [
+     0.607,
+     0.577,
+     0.645,
+     0.675,
+     0.711,
+     0.72,
+     0.718
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.07
+    ],
+    "acc_at_5s": 0.662,
+    "acc_at_8s": 0.656,
+    "acc_at_clip_end": 0.669,
+    "mean_time_to_confident_s": 3.76,
+    "median_time_to_confident_s": 3.22,
+    "std_time_to_confident_s": 2.83,
+    "confident_call_coverage": 0.076,
+    "decided_pct": 0.076,
+    "mean_clip_duration_s": 7.07
+   },
+   "hindi": {
+    "acc": [
+     0.538,
+     0.57,
+     0.538,
+     0.557,
+     0.62,
+     0.595,
+     0.614
+    ],
+    "auroc": [
+     0.567,
+     0.605,
+     0.593,
+     0.629,
+     0.682,
+     0.673,
+     0.682
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.58
+    ],
+    "acc_at_5s": 0.62,
+    "acc_at_8s": 0.595,
+    "acc_at_clip_end": 0.614,
+    "mean_time_to_confident_s": 3.36,
+    "median_time_to_confident_s": 3.27,
+    "std_time_to_confident_s": 2.77,
+    "confident_call_coverage": 0.063,
+    "decided_pct": 0.063,
+    "mean_clip_duration_s": 7.58
+   },
+   "all": {
+    "acc": [
+     0.56,
+     0.579,
+     0.584,
+     0.611,
+     0.651,
+     0.645,
+     0.668
+    ],
+    "auroc": [
+     0.584,
+     0.601,
+     0.63,
+     0.658,
+     0.707,
+     0.72,
+     0.728
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.54
+    ],
+    "acc_at_5s": 0.651,
+    "acc_at_8s": 0.645,
+    "acc_at_clip_end": 0.668,
+    "mean_time_to_confident_s": 3.41,
+    "median_time_to_confident_s": 3.0,
+    "std_time_to_confident_s": 2.52,
+    "confident_call_coverage": 0.066,
+    "decided_pct": 0.066,
+    "mean_clip_duration_s": 7.54
+   }
+  },
+  "d": {
+   "french": {
+    "acc": [
+     0.576,
+     0.594,
+     0.635,
+     0.635,
+     0.635,
+     0.612,
+     0.612
+    ],
+    "auroc": [
+     0.594,
+     0.598,
+     0.697,
+     0.709,
+     0.704,
+     0.698,
+     0.698
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     4.17
+    ],
+    "acc_at_5s": 0.635,
+    "acc_at_8s": 0.612,
+    "acc_at_clip_end": 0.612,
+    "mean_time_to_confident_s": 1.91,
+    "median_time_to_confident_s": 1.0,
+    "std_time_to_confident_s": 1.8,
+    "confident_call_coverage": 0.253,
+    "decided_pct": 0.253,
+    "mean_clip_duration_s": 4.17
+   }
+  },
+  "abcd": {
+   "indic": {
+    "kannada": {
+     "acc": [
+      0.57,
+      0.538,
+      0.576,
+      0.608,
+      0.627,
+      0.677,
+      0.703
+     ],
+     "auroc": [
+      0.597,
+      0.603,
+      0.642,
+      0.674,
+      0.72,
+      0.753,
+      0.771
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.96
+     ],
+     "acc_at_5s": 0.627,
+     "acc_at_8s": 0.677,
+     "acc_at_clip_end": 0.703,
+     "mean_time_to_confident_s": 2.74,
+     "median_time_to_confident_s": 2.0,
+     "std_time_to_confident_s": 2.22,
+     "confident_call_coverage": 0.108,
+     "decided_pct": 0.108,
+     "mean_clip_duration_s": 7.96
+    },
+    "telugu": {
+     "acc": [
+      0.561,
+      0.535,
+      0.541,
+      0.548,
+      0.599,
+      0.567,
+      0.599
+     ],
+     "auroc": [
+      0.609,
+      0.561,
+      0.608,
+      0.637,
+      0.677,
+      0.671,
+      0.676
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.07
+     ],
+     "acc_at_5s": 0.599,
+     "acc_at_8s": 0.567,
+     "acc_at_clip_end": 0.599,
+     "mean_time_to_confident_s": 3.04,
+     "median_time_to_confident_s": 2.0,
+     "std_time_to_confident_s": 2.48,
+     "confident_call_coverage": 0.089,
+     "decided_pct": 0.089,
+     "mean_clip_duration_s": 7.07
+    },
+    "hindi": {
+     "acc": [
+      0.563,
+      0.589,
+      0.563,
+      0.57,
+      0.601,
+      0.627,
+      0.652
+     ],
+     "auroc": [
+      0.577,
+      0.614,
+      0.635,
+      0.645,
+      0.684,
+      0.66,
+      0.68
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.58
+     ],
+     "acc_at_5s": 0.601,
+     "acc_at_8s": 0.627,
+     "acc_at_clip_end": 0.652,
+     "mean_time_to_confident_s": 1.87,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 1.87,
+     "confident_call_coverage": 0.108,
+     "decided_pct": 0.108,
+     "mean_clip_duration_s": 7.58
+    },
+    "all": {
+     "acc": [
+      0.564,
+      0.554,
+      0.56,
+      0.575,
+      0.609,
+      0.624,
+      0.651
+     ],
+     "auroc": [
+      0.594,
+      0.595,
+      0.63,
+      0.648,
+      0.691,
+      0.695,
+      0.71
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.54
+     ],
+     "acc_at_5s": 0.609,
+     "acc_at_8s": 0.624,
+     "acc_at_clip_end": 0.651,
+     "mean_time_to_confident_s": 2.52,
+     "median_time_to_confident_s": 2.0,
+     "std_time_to_confident_s": 2.24,
+     "confident_call_coverage": 0.101,
+     "decided_pct": 0.101,
+     "mean_clip_duration_s": 7.54
+    }
+   },
+   "french": {
+    "french": {
+     "acc": [
+      0.524,
+      0.506,
+      0.541,
+      0.541,
+      0.524,
+      0.518,
+      0.518
+     ],
+     "auroc": [
+      0.549,
+      0.541,
+      0.572,
+      0.569,
+      0.598,
+      0.596,
+      0.596
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      4.17
+     ],
+     "acc_at_5s": 0.524,
+     "acc_at_8s": 0.518,
+     "acc_at_clip_end": 0.518,
+     "mean_time_to_confident_s": 4.19,
+     "median_time_to_confident_s": 3.0,
+     "std_time_to_confident_s": 2.77,
+     "confident_call_coverage": 0.041,
+     "decided_pct": 0.041,
+     "mean_clip_duration_s": 4.17
+    }
+   }
+  }
+ },
+ "xlsr300m": {
+  "abc": {
+   "kannada": {
+    "acc": [
+     0.582,
+     0.722,
+     0.797,
+     0.854,
+     0.88,
+     0.88,
+     0.905
+    ],
+    "auroc": [
+     0.728,
+     0.85,
+     0.911,
+     0.954,
+     0.962,
+     0.974,
+     0.981
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.96
+    ],
+    "acc_at_5s": 0.88,
+    "acc_at_8s": 0.88,
+    "acc_at_clip_end": 0.905,
+    "mean_time_to_confident_s": 2.26,
+    "median_time_to_confident_s": 1.0,
+    "std_time_to_confident_s": 2.71,
+    "confident_call_coverage": 0.848,
+    "decided_pct": 0.848,
+    "mean_clip_duration_s": 7.96
+   },
+   "telugu": {
+    "acc": [
+     0.58,
+     0.669,
+     0.783,
+     0.828,
+     0.866,
+     0.898,
+     0.917
+    ],
+    "auroc": [
+     0.755,
+     0.818,
+     0.879,
+     0.899,
+     0.946,
+     0.97,
+     0.977
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.07
+    ],
+    "acc_at_5s": 0.866,
+    "acc_at_8s": 0.898,
+    "acc_at_clip_end": 0.917,
+    "mean_time_to_confident_s": 2.36,
+    "median_time_to_confident_s": 1.0,
+    "std_time_to_confident_s": 2.81,
+    "confident_call_coverage": 0.803,
+    "decided_pct": 0.803,
+    "mean_clip_duration_s": 7.07
+   },
+   "hindi": {
+    "acc": [
+     0.62,
+     0.677,
+     0.759,
+     0.766,
+     0.842,
+     0.892,
+     0.911
+    ],
+    "auroc": [
+     0.695,
+     0.787,
+     0.833,
+     0.866,
+     0.918,
+     0.943,
+     0.948
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.58
+    ],
+    "acc_at_5s": 0.842,
+    "acc_at_8s": 0.892,
+    "acc_at_clip_end": 0.911,
+    "mean_time_to_confident_s": 2.85,
+    "median_time_to_confident_s": 2.0,
+    "std_time_to_confident_s": 3.24,
+    "confident_call_coverage": 0.835,
+    "decided_pct": 0.835,
+    "mean_clip_duration_s": 7.58
+   },
+   "all": {
+    "acc": [
+     0.594,
+     0.689,
+     0.78,
+     0.816,
+     0.863,
+     0.89,
+     0.911
+    ],
+    "auroc": [
+     0.727,
+     0.815,
+     0.877,
+     0.909,
+     0.943,
+     0.961,
+     0.969
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     7.54
+    ],
+    "acc_at_5s": 0.863,
+    "acc_at_8s": 0.89,
+    "acc_at_clip_end": 0.911,
+    "mean_time_to_confident_s": 2.49,
+    "median_time_to_confident_s": 1.0,
+    "std_time_to_confident_s": 2.94,
+    "confident_call_coverage": 0.829,
+    "decided_pct": 0.829,
+    "mean_clip_duration_s": 7.54
+   }
+  },
+  "d": {
+   "french": {
+    "acc": [
+     0.712,
+     0.776,
+     0.865,
+     0.894,
+     0.906,
+     0.906,
+     0.906
+    ],
+    "auroc": [
+     0.762,
+     0.853,
+     0.943,
+     0.967,
+     0.971,
+     0.973,
+     0.973
+    ],
+    "times_s": [
+     0.5,
+     1.0,
+     2.0,
+     3.0,
+     5.0,
+     8.0,
+     4.17
+    ],
+    "acc_at_5s": 0.906,
+    "acc_at_8s": 0.906,
+    "acc_at_clip_end": 0.906,
+    "mean_time_to_confident_s": 1.22,
+    "median_time_to_confident_s": 1.0,
+    "std_time_to_confident_s": 1.09,
+    "confident_call_coverage": 0.906,
+    "decided_pct": 0.906,
+    "mean_clip_duration_s": 4.17
+   }
+  },
+  "abcd": {
+   "indic": {
+    "kannada": {
+     "acc": [
+      0.658,
+      0.797,
+      0.823,
+      0.867,
+      0.899,
+      0.911,
+      0.924
+     ],
+     "auroc": [
+      0.743,
+      0.86,
+      0.918,
+      0.953,
+      0.968,
+      0.975,
+      0.98
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.96
+     ],
+     "acc_at_5s": 0.899,
+     "acc_at_8s": 0.911,
+     "acc_at_clip_end": 0.924,
+     "mean_time_to_confident_s": 2.2,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 2.74,
+     "confident_call_coverage": 0.842,
+     "decided_pct": 0.842,
+     "mean_clip_duration_s": 7.96
+    },
+    "telugu": {
+     "acc": [
+      0.726,
+      0.758,
+      0.834,
+      0.834,
+      0.911,
+      0.917,
+      0.943
+     ],
+     "auroc": [
+      0.782,
+      0.822,
+      0.885,
+      0.902,
+      0.95,
+      0.967,
+      0.974
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.07
+     ],
+     "acc_at_5s": 0.911,
+     "acc_at_8s": 0.917,
+     "acc_at_clip_end": 0.943,
+     "mean_time_to_confident_s": 2.38,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 2.95,
+     "confident_call_coverage": 0.803,
+     "decided_pct": 0.803,
+     "mean_clip_duration_s": 7.07
+    },
+    "hindi": {
+     "acc": [
+      0.677,
+      0.759,
+      0.778,
+      0.791,
+      0.842,
+      0.88,
+      0.892
+     ],
+     "auroc": [
+      0.75,
+      0.818,
+      0.862,
+      0.88,
+      0.927,
+      0.94,
+      0.942
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.58
+     ],
+     "acc_at_5s": 0.842,
+     "acc_at_8s": 0.88,
+     "acc_at_clip_end": 0.892,
+     "mean_time_to_confident_s": 2.73,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 3.19,
+     "confident_call_coverage": 0.842,
+     "decided_pct": 0.842,
+     "mean_clip_duration_s": 7.58
+    },
+    "all": {
+     "acc": [
+      0.687,
+      0.772,
+      0.812,
+      0.831,
+      0.884,
+      0.903,
+      0.92
+     ],
+     "auroc": [
+      0.758,
+      0.833,
+      0.888,
+      0.914,
+      0.949,
+      0.961,
+      0.966
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      7.54
+     ],
+     "acc_at_5s": 0.884,
+     "acc_at_8s": 0.903,
+     "acc_at_clip_end": 0.92,
+     "mean_time_to_confident_s": 2.44,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 2.98,
+     "confident_call_coverage": 0.829,
+     "decided_pct": 0.829,
+     "mean_clip_duration_s": 7.54
+    }
+   },
+   "french": {
+    "french": {
+     "acc": [
+      0.647,
+      0.788,
+      0.853,
+      0.9,
+      0.912,
+      0.912,
+      0.912
+     ],
+     "auroc": [
+      0.748,
+      0.883,
+      0.95,
+      0.964,
+      0.969,
+      0.967,
+      0.967
+     ],
+     "times_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      5.0,
+      8.0,
+      4.17
+     ],
+     "acc_at_5s": 0.912,
+     "acc_at_8s": 0.912,
+     "acc_at_clip_end": 0.912,
+     "mean_time_to_confident_s": 1.44,
+     "median_time_to_confident_s": 1.0,
+     "std_time_to_confident_s": 1.22,
+     "confident_call_coverage": 0.841,
+     "decided_pct": 0.841,
+     "mean_clip_duration_s": 4.17
+    }
+   }
+  }
+ },
+ "speed": {
+  "acoustic": {
+   "cpu": {
+    "n": 100,
+    "gpu": false,
+    "warmup": true,
+    "repeats": 3,
+    "torch_num_threads": 8,
+    "input_s": {
+     "5s": 5,
+     "8s": 8,
+     "full": null
+    },
+    "5s": 0.0367,
+    "5s_min": 0.0355,
+    "5s_max": 0.0368,
+    "5s_runs": [
+     0.0355,
+     0.0368,
+     0.0367
+    ],
+    "8s": 0.0357,
+    "8s_min": 0.0355,
+    "8s_max": 0.0359,
+    "8s_runs": [
+     0.0355,
+     0.0357,
+     0.0359
+    ],
+    "full": 0.0373,
+    "full_min": 0.0373,
+    "full_max": 0.0397,
+    "full_runs": [
+     0.0373,
+     0.0397,
+     0.0373
+    ],
+    "rest_s_between_cuts": 0
+   },
+   "live_on_laptop_cpu": true
+  },
+  "xlsr300m": {
+   "cpu": {
+    "n": 100,
+    "gpu": false,
+    "warmup": true,
+    "repeats": 3,
+    "torch_num_threads": 8,
+    "input_s": {
+     "5s": 5,
+     "8s": 8,
+     "full": null
+    },
+    "5s": 0.1079,
+    "5s_min": 0.1059,
+    "5s_max": 0.1089,
+    "5s_runs": [
+     0.1089,
+     0.1059,
+     0.1079
+    ],
+    "8s": 0.0872,
+    "8s_min": 0.0851,
+    "8s_max": 0.0946,
+    "8s_runs": [
+     0.0851,
+     0.0872,
+     0.0946
+    ],
+    "full": 0.0887,
+    "full_min": 0.088,
+    "full_max": 0.0908,
+    "full_runs": [
+     0.0887,
+     0.088,
+     0.0908
+    ],
+    "rest_s_between_cuts": 90
+   },
+   "gpu": {
+    "n": 100,
+    "gpu": true,
+    "warmup": true,
+    "repeats": 3,
+    "torch_num_threads": 8,
+    "input_s": {
+     "5s": 5,
+     "8s": 8,
+     "full": null
+    },
+    "5s": 0.0039,
+    "5s_min": 0.0038,
+    "5s_max": 0.004,
+    "5s_runs": [
+     0.004,
+     0.0039,
+     0.0038
+    ],
+    "8s": 0.0038,
+    "8s_min": 0.0038,
+    "8s_max": 0.0038,
+    "8s_runs": [
+     0.0038,
+     0.0038,
+     0.0038
+    ],
+    "full": 0.0037,
+    "full_min": 0.0037,
+    "full_max": 0.0037,
+    "full_runs": [
+     0.0037,
+     0.0037,
+     0.0037
+    ],
+    "rest_s_between_cuts": 0
+   },
+   "live_on_laptop_cpu": true
+  }
+ }
+}

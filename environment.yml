@@ -1,0 +1,16 @@
+# Windows/Linux with an NVIDIA GPU (CUDA 12.6 build of PyTorch; works with recent drivers, e.g. 617.x).
+# Create:  conda env create -f environment.yml    Update:  conda env update -f environment.yml --prune
+# No GPU? This still runs on CPU. CPU-only/uv alternative: requirements.txt
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+name: rs-classifier
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ffmpeg
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - -r requirements.txt
+      - torch==2.14.1+cu126

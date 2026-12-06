@@ -1,0 +1,20 @@
+__pycache__/
+.venv/
+.env
+.ipynb_checkpoints/
+AGENTS.md
+smoke_test/
+rs-classifier-clips/
+*.parquet
+
+# in-flight compatibility copy (canonical sample is data/meta.csv)
+data_multi/
+
+# audio, shards, feature caches
+data/clips/
+data/raw/
+data/cache/
+data/official/
+data/pfc/
+data/meta_rebuilt.csv
+data/meta_official.csv

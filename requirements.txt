@@ -1,0 +1,18 @@
+numpy
+pandas
+scipy
+scikit-learn==1.9.1
+librosa
+soundfile
+joblib==1.6.0
+pyarrow
+# PyTorch 2.14.1. CPU: pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+# Tested CUDA 12.6: pip install torch==2.14.1+cu126 --extra-index-url https://download.pytorch.org/whl/cu126
+# environment.yml installs the CUDA build last so conda env create keeps +cu126.
+torch==2.14.1
+transformers==5.26.0
+matplotlib
+huggingface_hub
+jupyter
+ipykernel
+ipywidgets
